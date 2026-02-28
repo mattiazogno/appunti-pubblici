@@ -8,7 +8,7 @@ Esegui questi comandi una sola volta sul tuo computer:
 
 ```shellscript
 git config --global user.name "Mario Rossi"
-git config --global user.email "mario.rossi@casagrande.vr.it"
+git config --global user.email "mario.rossi@online.vr.it"
 ```
 
 Verifica con:
@@ -43,7 +43,7 @@ Comportamento atteso:
    # Oppure percorso esplicito Windows
    cat "$HOME/.ssh/id_ed25519.pub"
    ```
-2. Vai su: **[https://gitlab.online.it](https://gitlab.casagrande.vr.it)** → Icona profilo (in alto a destra) → **Preferences** / **Impostazioni** → **SSH Keys** (nel menu di sinistra)
+2. Vai su: **[https://gitlab.online.it](https://gitlab.online.vr.it)** → Icona profilo (in alto a destra) → **Preferences** / **Impostazioni** → **SSH Keys** (nel menu di sinistra)
 3. Clicca **Add new key**
    * **Title**: metti qualcosa di riconoscibile es. “Laptop 2026”
    * **Key**: incolla **tutto** il contenuto (inclusi ssh-ed25519 e l’email finale)
@@ -88,7 +88,7 @@ C:\Users\mrossi\
 │   └── known_hosts         ← viene popolato automaticamente
 └── Desktop\
     └── progetti\
-        └── casagrande\
+        └── online\
             └── repo-esempio\   ← cartella clonata
 ```
 
